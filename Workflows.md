@@ -7,7 +7,7 @@ When getting ready work on a new feature:
 1. Do your coding work in this branch
 1. Commit your work
 1. Push feature branch to remote repo
-1. Create Pull Request with the following base:master compare:<feature-branch>
+1. Create Pull Request with the following base:development compare:<feature-branch>
 
 
 Daily workflow - may change day to day
